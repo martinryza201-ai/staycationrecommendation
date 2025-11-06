@@ -1,0 +1,358 @@
+<a href="" > </a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StaycationRecommendation</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <style>
+    /* === GLOBAL === */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* === PARTICLES BACKGROUND === */
+    #particles-js {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+    }
+
+    /* === HEADER === */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #374394;
+    }
+    nav a {
+      margin: 0 12px;
+      color: #1884c3;
+      text-decoration: none;
+      transition: color 5s;
+    }
+    nav a:hover { color: #36a6da; }
+
+    /* === HERO === */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .profile-glow {
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      padding: 8px;
+      background: radial-gradient(circle, #467397, #6aceec);
+      box-shadow: 0 0 40px #5dddca, 0 0 80px #4eb8b9;
+      margin-bottom: 20px;
+    }
+    .profile-pic {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .hero h2 { font-size: 32px; margin: 10px 0; }
+    .hero h3 { font-size: 22px; margin: 10px 0; color: #4081ac; }
+    .highlight { color: #2794bb; }
+
+    .buttons { margin: 20px 0; }
+    .btn {
+      background: #0b5c73;
+      color: #000;
+      padding: 12px 25px;
+      margin: 5px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 5s;
+    }
+    .btn:hover { background: #52f6ff; color: #000; }
+    .btn-alt {
+      background: transparent;
+      border: 2px solid #45a9e4;
+      color: #84c7f0;
+    }
+    .btn-alt:hover { background: #4581c5; color: #000; }
+
+    .socials a {
+      margin: 0 10px;
+      color: #73a5d2;
+      font-size: 22px;
+      transition: transform 10s;
+    }
+    .socials a:hover { transform: scale(3.2); }
+
+    /* === SECTIONS === */
+    section {
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: #95e0fd;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(38, 172, 212, 0.4);
+      transition: transform 30s;
+      min-width: 150px;
+    }
+    .card:hover { transform: scale(0.1); }
+
+    /* === FOOTER === */
+    footer {
+      background: #118ead;
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PARTICLES BACKGROUND -->
+  <div id="particles-js"></div>
+
+  <!-- NAVIGATION -->
+  <header>
+    <h1 class="logo">StaycationRecommendation</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#Reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="profile-glow">
+      <img src="image2.PNG" alt="My Picture" class="profile-pic">
+    </div>
+    <h2>Hi, it's <span class="highlight">Br staycation</span></h2>
+    <h3>Relax your mind. <span id="typing">enjoy the stay here</span></h3>
+    <p>Welcome to Br staycation ✨</p>
+    <div class="buttons">
+      <a href="#contact" class="btn">Book now</a>
+      <a href="resume.pdf" class="btn btn-alt">Download Airbnb app</a>
+    </div>
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Looking for an aesthetic staycation room with city view in Antipolo? 🌇🏙️🌌
+BR Staycation 
+Room 1 
+📍Location: 
+ 102 Plaza Condominium
+along Marcos Highway, Pagrai Hills Antipolo City 
+-10 mins away from LRT 2 Antipolo
+INCLUSIONS: 
+ Fully Air-Conditioned Room 
+ Smart TV, Netflix HD , Youtube
+ Unlimited WI-FI 
+ PS4 w/ 2 Controllers 
+ Cards and Board Games
+ Extra Mattress (if needed)
+ Complete Kithen wares/utensils 
+ Refrigerator, Rice Cooker , Microwave Oven, Electric Cooker, Induction Cooker and Electric Kettle
+ Karaoke Mic and Speaker 
+ Shower Heater
+ 2 Bath Towels and Tissue
+ Free Shampoo,Conditioner, and Hand Soap
+ 2 sets of Toothbrush,Toothpaste, And Soap
+ Coffee Counter Top Table with City View
+ Unlimited Coffee
+AMENITIES:
+Garden Rooftop with City View 
+ Playground
+ Kiddie Pool Pass upto 2 children (1-12 years old) 
+ 24 Hours Security
+ Pay parking 
+   Motorcycle - 150 overnight
+   4 wheels - 250 overnight
+WALKING DISTANCE TO:
+ 7 Eleven
+ Puregold
+ Wet Market
+ Milktea and Coffee Shops
+NEARBY TOURIST SPOTS
+ Pinto Art Museum 
+Cloud 9
+Padis Point
+Kaulayaw
+𝗥𝗔𝗧𝗘𝗦:
+𝗪𝗘𝗘𝗞𝗗𝗔𝗬𝗦 
+Monday to Thursday
+ 1,200 8hrs  - 2pax
+ 1,300 12hrs - 2pax
+ 1,700 22hrs - 2pax
+𝗪𝗘𝗘𝗞𝗘𝗡𝗗 & 𝗛𝗢𝗟𝗜𝗗𝗔𝗬𝗦 
+Saturday
+ 2,000 22hrs - 2pax
+Friday and Sunday
+ 1,200 8hrs - 2pax
+ 1,500 12hrs - 2pax
+ 1,800 22hrs - 2pax
+Promo Rate
+2 days
+ 3,200  2pax - Weekdays
+ 3,600  2pax - Weekends
+3 days
+ 4,600 3 days - 2pax - Weekdays
+ 5,000 3 days - 2pax - Weekends
+  300/per extra person
+Message us now for available dates ! 📩
+Our Airbnb Link:
+https://www.airbnb.com/l/IGVmXRyR
+https://www.airbnb.com/slink/HLdqO045.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="cards">
+      <div class="card">Food delivery</div>
+      <div class="card">Video games</div>
+      <div class="card">Board games</div>
+    </div>
+  </section>
+
+  <!-- Photos -->
+  <section id="photos">
+  <h2>Photos</h2>
+  <div class="photo-gallery">
+    <img src="mg6.jpg" alt="Photo 1">
+    <img src="mg7.jpg" alt="Photo 2">
+    <img src="mg8.jpg" alt="Photo 3">
+    <img src="OIP.webp" alt="Photo 4">
+    <img src="mg5.webp" alt="Photo 5">
+  </div>
+</section>
+
+<style>
+.photo-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo-gallery img {
+  width: 500px;
+  height: 500px;
+  border: 3px solid black;
+  object-fit: cover;
+}
+</style>
+
+
+  <!-- Reviews -->
+  <section id="Reviews">
+    <h2>Reviews</h2>
+    <p>"Amazing rooms!" - Client</p>
+    <p>"Very relaxing place." - Friend</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: martinryza201@gmail.com</p>
+    <p>Phone: +63 9293262804</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ryza Martin | All Rights Reserved</p>
+  </footer>
+
+  <!-- TYPING EFFECT -->
+  <script>
+    const words = ["Hi, it's", "Br staycation", "Enjoy the stay!"];
+    let i = 0, j = 0, currentWord = "", isDeleting = false;
+
+    function type() {
+      if (i < words.length) {
+        if (!isDeleting && j <= words[i].length) {
+          currentWord = words[i].substring(0, j++);
+        } else if (isDeleting && j >= 1) {
+          currentWord = words[i].substring(0, j--);
+        }
+        document.getElementById("typing").textContent = currentWord;
+
+        if (j === words[i].length) {
+          isDeleting = true;
+          setTimeout(type, 1200);
+        } else if (isDeleting && j === 1) {
+          isDeleting = false;
+          i = (i + 1) % words.length;
+          setTimeout(type, 1000);
+        }
+        setTimeout(type, isDeleting ? 20 : 1150);
+      }
+    }
+    type();
+  </script>
+
+  <!-- PARTICLES CONFIG -->
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 90, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#00ffe5" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 15, "random": true },
+        "size": { "value": 3, "random": true },
+        "line_linked": { "enable": true, "distance": 150, "color": "#00ffe5", "opacity": 15, "width": 1 },
+        "move": { "enable": true, "speed": 35, "direction": "none", "random": false, "straight": false, "bounce": false }
+      },
+      "interactivity": {
+        "detect_on": "canvas",
+        "events": { "onhover": { "enable": true, "mode": "repulse" }, "onclick": { "enable": true, "mode": "push" } },
+        "modes": {
+          "repulse": { "distance": 100, "duration": 35 },
+          "push": { "particles_nb": 4 }
+        }
+      },
+      "retina_detect": true
+    });
+  </script>
+
+</body>
+</html>
